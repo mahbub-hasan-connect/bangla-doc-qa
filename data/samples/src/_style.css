@@ -1,0 +1,5 @@
+@font-face { font-family: bn; src: url(NotoSansBengali.ttf); }
+body { font-family: bn, "DejaVu Sans", sans-serif; font-size: 12pt; line-height: 1.6; margin: 2cm; }
+.page { page-break-after: always; }
+.note { font-size: 9pt; color: #555; }
+table { border-collapse: collapse; } td, th { border: 1px solid #999; padding: 4px 8px; }

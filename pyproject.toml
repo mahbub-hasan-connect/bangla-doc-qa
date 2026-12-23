@@ -1,0 +1,85 @@
+[project]
+name = "bangla-doc-qa"
+version = "0.1.0"
+description = "Ask questions about Bangla and English PDFs and get answers that cite the page they came from (hybrid RAG)."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Faysal" }]
+requires-python = ">=3.12"
+dependencies = [
+    "bm25s>=0.3.17",
+    "faiss-cpu>=1.16.1",
+    "fastapi>=0.168.2",
+    "gradio>=6.33.1",
+    "numpy>=2.0",
+    "openai>=3.72.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pymupdf>=2.2",
+    "python-multipart>=0.0.36",
+    "typer>=0.29.4",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.optional-dependencies]
+# Local embeddings and re-ranking on this computer (PyTorch, ~1.5 GB RAM).
+# Not needed with API embeddings (the default with Gemini). Install with:
+#   uv sync --extra local
+local = [
+    "sentence-transformers>=6.3.0",
+    "torch>=2.6",
+]
+
+[project.scripts]
+bdqa = "bangla_doc_qa.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28",
+    "mypy>=2.5.0",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.7",
+]
+
+# ---------- Tooling ----------
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/F: pycodestyle + pyflakes, I: import order, B: bugbear, UP: modern syntax,
+# SIM: simplifications, RUF: ruff-specific, N: naming, PTH: use pathlib.
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "N", "PTH"]
+# RUF001-003 flag "ambiguous" Unicode characters. Bangla text is intentional here.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+# Many ML libraries ship without type hints.
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["tests.*"]
+disallow_untyped_defs = false
+disallow_untyped_calls = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["slow: needs model downloads or network (deselect with -m 'not slow')"]
+
+[tool.coverage.run]
+source = ["bangla_doc_qa"]
+omit = ["src/bangla_doc_qa/ui.py"]
