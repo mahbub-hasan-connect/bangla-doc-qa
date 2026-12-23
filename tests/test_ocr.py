@@ -111,3 +111,32 @@ def test_ocr_page_cap_is_configurable() -> None:
     pages = load_pdf_bytes(scanned_pdf(3), source_name="scan.pdf", ocr=ocr, max_ocr_pages=1)
     assert [p.page for p in pages] == [1]
     assert len(ocr.calls) == 1
+
+
+def garbled_pdf() -> bytes:
+    doc = pymupdf.open()
+    doc.new_page().insert_text((50, 50), "evsjv k e¨vsK cÖavb Kvh©vjq wbe©vnx Kg©KZ©v")
+    data: bytes = doc.tobytes()
+    return data
+
+
+def test_garbled_text_layer_is_replaced_by_ocr() -> None:
+    ocr = FakeOCR()
+    pages = load_pdf_bytes(garbled_pdf(), source_name="bijoy.pdf", ocr=ocr)
+    assert len(ocr.calls) == 1
+    assert "৬০ দিন" in pages[0].text and "Kvh" not in pages[0].text
+
+
+def test_garbled_text_is_kept_when_ocr_is_missing_or_empty() -> None:
+    for ocr in (None, FakeOCR(text="")):
+        pages = load_pdf_bytes(garbled_pdf(), source_name="bijoy.pdf", ocr=ocr)
+        assert "Kvh" in pages[0].text
+
+
+def test_healthy_bangla_samples_do_not_call_ocr() -> None:
+    from tests.conftest import SAMPLES
+
+    ocr = FakeOCR()
+    for path in SAMPLES.glob("*.pdf"):
+        load_pdf_bytes(path.read_bytes(), source_name=path.name, ocr=ocr)
+    assert ocr.calls == []

@@ -206,8 +206,12 @@ These all came up while building this project. Each has a test in [`tests/`](tes
    Bangla ones. Language detection treats a question as Bangla when at least 30% of its
    letters are Bangla.
 
-Not solved yet: legacy-font PDFs (Bijoy/SutonnyMJ), which store Bangla as Latin
-characters. Scanned PDFs and photos are handled by OCR through Gemini's vision model.
+10. **Garbled text layers.** Many real notices look fine but extract as nonsense: old Bijoy
+    fonts (SutonnyMJ) store `বাংলাদেশ` as ``evsjv‡`k``, and some Unicode fonts map glyphs to
+    the wrong letters. The app detects such pages and reads them with OCR instead, which
+    costs one Gemini call per page.
+
+Scanned PDFs and photos are also handled by OCR through Gemini's vision model.
 
 ## Project structure
 
@@ -263,7 +267,7 @@ CI runs the same checks on every push and pull request.
 
 ## Roadmap
 
-- Convert legacy Bijoy/SutonnyMJ text to Unicode.
+- Convert legacy Bijoy/SutonnyMJ text to Unicode directly, without an OCR call.
 - Answer-quality evaluation with an LLM judge, and a larger question set from real notices.
 
 ## License

@@ -4,6 +4,7 @@ import pytest
 
 from bangla_doc_qa.text import (
     detect_language,
+    looks_garbled,
     looks_like_banglish,
     normalize,
     split_sentences,
@@ -86,3 +87,19 @@ def test_detect_language(text: str, lang: str) -> None:
 )
 def test_looks_like_banglish(text: str, expected: bool) -> None:
     assert looks_like_banglish(text) is expected
+
+
+@pytest.mark.parametrize(
+    ("text", "garbled"),
+    [
+        ("evsjv‡`k e¨vsK cÖavb Kvh©vjq gwZwSj, XvKv-1000", True),  # Bijoy font
+        ("সু\u09a9াযবাইজরয ডেটা ভযাননজনভন্ট এন্ড", True),  # unassigned code point
+        ("বাংলাদেশ ব্াংক িাতরখ", True),  # signs in impossible places
+        ("বাংলাদেশ ব্যাংক, প্রধান কার্যালয়, মতিঝিল, ঢাকা-১০০০। তারিখ: ১০ ফেব্রুয়ারি", False),
+        ("The exam fee is 1,200 taka. © 2026 University of Dhaka, all rights reserved.", False),
+        ("Les étudiants étrangers doivent être présents à l'université.", False),
+        ("", False),
+    ],
+)
+def test_looks_garbled(text: str, garbled: bool) -> None:
+    assert looks_garbled(text) is garbled
