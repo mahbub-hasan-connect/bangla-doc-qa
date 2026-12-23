@@ -540,7 +540,7 @@ def markdown_report(
 ) -> str:
     parts = [
         f"Run with `uv run bdqa eval --answers --update-readme` on {total_questions} labelled "
-        f"questions over the three sample PDFs ({settings_note}).",
+        f"questions over the PDFs in the test set ({settings_note}).",
         "",
         "**Retrieval** (page level, no answer generation):",
         "",

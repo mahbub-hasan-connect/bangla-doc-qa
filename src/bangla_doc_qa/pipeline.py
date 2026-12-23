@@ -147,11 +147,10 @@ class RAGPipeline:
         if not pages:
             logger.warning("%s: no text found (scanned without OCR, or blank). Skipped.", name)
             return 0
-        self.index.remove_source(name)
         chunks = chunk_pages(
             pages, chunk_size=self.settings.chunk_size, overlap=self.settings.chunk_overlap
         )
-        added = self.index.add(chunks)
+        added = self.index.replace_source(name, chunks)
         self._index_version += 1
         # Keep the original so the UI can offer it for download and open cited pages.
         path = self.document_path(name)

@@ -10,7 +10,7 @@ import pymupdf
 
 from bangla_doc_qa.ocr import IMAGE_TYPES, OCR
 from bangla_doc_qa.schemas import Page
-from bangla_doc_qa.text import normalize
+from bangla_doc_qa.text import looks_garbled, normalize
 
 logger = logging.getLogger(__name__)
 
@@ -73,8 +73,10 @@ def load_pdf_bytes(
     On Windows an open handle stops the file from being deleted, which broke
     cleanup of temporary uploads when a PDF failed to parse.
 
-    Pages without a text layer (scans) are rendered to an image and sent to
-    `ocr` if one is given (at most `max_ocr_pages` per file); otherwise skipped.
+    Pages without a text layer (scans) and pages whose text is garbled (old Bijoy
+    fonts, broken glyph maps) are rendered to an image and sent to `ocr` if one is
+    given, at most `max_ocr_pages` per file. Otherwise scans are skipped and garbled
+    text is kept as it is.
     """
     name = source_name
     pages: list[Page] = []
@@ -86,15 +88,23 @@ def load_pdf_bytes(
             # by position and drops some of them (দপ্তর came out as দপ্র in our samples).
             raw = page.get_text("text")
             text = normalize(raw)
-            if len(text) < MIN_TEXT_CHARS and ocr is not None and ocr_pages < max_ocr_pages:
-                ocr_pages += 1
-                image = page.get_pixmap(dpi=OCR_DPI).tobytes("png")
-                text = normalize(ocr.image_to_text(image, "image/png"))
-                logger.info("OCR read %d characters from %s page %d", len(text), name, number)
+            garbled = looks_garbled(text)
+            if len(text) < MIN_TEXT_CHARS or garbled:
+                if ocr is not None and ocr_pages < max_ocr_pages:
+                    ocr_pages += 1
+                    image = page.get_pixmap(dpi=OCR_DPI).tobytes("png")
+                    ocr_text = normalize(ocr.image_to_text(image, "image/png"))
+                    logger.info(
+                        "OCR read %d characters from %s page %d", len(ocr_text), name, number
+                    )
+                    if len(ocr_text) >= MIN_TEXT_CHARS:
+                        text = ocr_text
+                elif garbled:
+                    logger.warning("%s page %d: garbled text, and no OCR to fix it", name, number)
             if len(text) >= MIN_TEXT_CHARS:
                 pages.append(Page(source=name, page=number, text=text))
     if ocr is not None and ocr_pages == max_ocr_pages:
-        logger.warning("%s: OCR stopped after %d scanned pages", name, max_ocr_pages)
+        logger.warning("%s: OCR stopped after %d pages", name, max_ocr_pages)
     return pages
 
 

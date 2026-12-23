@@ -87,6 +87,38 @@ def _join_broken_lines(text: str) -> str:
     return "\n".join(out)
 
 
+# Symbols that Bijoy-encoded fonts (SutonnyMJ) use as Bangla glyphs: "বাংলাদেশ" is stored
+# as "evsjv‡`k". Accented letters are left out, so French or German text is not flagged.
+_BIJOY_SYMBOL_RE = re.compile("[‡†¨©ª«¬®¯°±²³µ¶¸¹º»¼½¾¿×÷]")
+_BN_WORD_RE = re.compile(f"[{_BN_CHAR}\u200c\u200d]+")
+# Sequences real Bangla never has: a sign with no letter before it, a vowel sign after
+# hasanta, or two vowel signs in a row.
+_BN_SIGN = "\u09be-\u09cc"
+_IMPOSSIBLE_RE = re.compile(
+    f"(?<![{_BN_CHAR}\u200c\u200d])[\u0981-\u0983{_BN_SIGN}{HASANTA}]"
+    f"|{HASANTA}[{_BN_SIGN}]|[{_BN_SIGN}]{{2}}"
+)
+# On real notices, garbled pages scored 8% or more on these checks and healthy ones under 1%.
+_GARBLED_SHARE = 0.04
+
+
+def looks_garbled(text: str) -> bool:
+    """Guess whether a PDF's text layer is unreadable although the page looks fine.
+
+    Two causes are common in Bangladeshi notices: old Bijoy fonts, which store Bangla as
+    Latin characters, and Unicode fonts whose PDF maps glyphs to the wrong letters.
+    """
+    letters = sum(c.isalpha() for c in text)
+    if letters and len(_BIJOY_SYMBOL_RE.findall(text)) / letters >= _GARBLED_SHARE:
+        return True
+    words = len(_BN_WORD_RE.findall(text))
+    if not words:
+        return False
+    # Wrong glyph maps often give code points that Unicode has never assigned.
+    unassigned = sum(unicodedata.category(c) == "Cn" for c in _BN_LETTER_RE.findall(text))
+    return (unassigned + len(_IMPOSSIBLE_RE.findall(text))) / words >= _GARBLED_SHARE
+
+
 def tokenize(text: str, *, remove_stopwords: bool = True) -> list[str]:
     """Split text into lowercase search tokens without breaking Bangla words."""
     text = normalize(text).lower().translate(_BN_DIGITS)

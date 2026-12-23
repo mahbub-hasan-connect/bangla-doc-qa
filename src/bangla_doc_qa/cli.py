@@ -48,6 +48,9 @@ def ask(question: str) -> None:
 @app.command(name="eval")
 def evaluate(
     eval_file: Path = Path("eval/questions.jsonl"),
+    docs: Annotated[Path, typer.Option(help="Folder of PDFs that the questions are about.")] = Path(
+        "data/samples"
+    ),
     answers: Annotated[
         bool, typer.Option(help="Also ask every question for real (about 95 LLM calls).")
     ] = False,
@@ -82,12 +85,12 @@ def evaluate(
     items = load_eval_set(eval_file)
     need_llm = answers or rewrite
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        # A fresh index of the sample PDFs only, so your own uploads don't change the scores.
+        # A fresh index of the `docs` folder only, so your own uploads don't change the scores.
         settings = get_settings().model_copy(
             update={
                 "index_dir": Path(tmp) / "index",
                 "files_dir": Path(tmp) / "files",
-                "preload_dir": Path("data/samples"),
+                "preload_dir": docs,
                 "cache_size": 0,
             }
         )

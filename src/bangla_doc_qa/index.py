@@ -15,7 +15,7 @@ from pathlib import Path
 import bm25s
 import faiss
 
-from bangla_doc_qa.embeddings import Embedder
+from bangla_doc_qa.embeddings import Embedder, Vectors
 from bangla_doc_qa.schemas import Chunk
 from bangla_doc_qa.text import tokenize
 
@@ -47,23 +47,44 @@ class HybridIndex:
         if not new:
             return 0
         vectors = self.embedder.embed_passages([c.text for c in new])
+        self._append(new, vectors)
+        return len(new)
+
+    def replace_source(self, source: str, chunks: list[Chunk]) -> int:
+        """Swap one file's chunks for new ones. Returns how many were added.
+
+        The new chunks are embedded before anything is removed, so if embedding fails
+        (e.g. a rate limit) the index is left exactly as it was.
+        """
+        new = list({c.id: c for c in chunks}.values())
+        vectors = self.embedder.embed_passages([c.text for c in new]) if new else None
+        self.remove_source(source)
+        if vectors is not None:
+            self._append(new, vectors)
+        return len(new)
+
+    def remove_source(self, source: str) -> int:
+        """Drop every chunk of one file. The other files keep their stored vectors."""
+        keep = [i for i, c in enumerate(self.chunks) if c.source != source]
+        removed = len(self.chunks) - len(keep)
+        if removed == 0 or self._faiss is None:
+            return 0
+        # Reuse the stored vectors: embedding again would cost API calls and could fail.
+        vectors = self._faiss.reconstruct_n(0, self._faiss.ntotal)[keep]
+        chunks = [self.chunks[i] for i in keep]
+        self.chunks, self._faiss, self._bm25 = [], None, None
+        if chunks:
+            self._append(chunks, vectors)
+        return removed
+
+    def _append(self, chunks: list[Chunk], vectors: Vectors) -> None:
         if self._faiss is None:
             # IndexFlatIP = exact search by inner product. Exact search is fast
             # enough for tens of thousands of chunks; switch to HNSW beyond that.
             self._faiss = faiss.IndexFlatIP(vectors.shape[1])
         self._faiss.add(vectors)
-        self.chunks.extend(new)
+        self.chunks.extend(chunks)
         self._rebuild_bm25()
-        return len(new)
-
-    def remove_source(self, source: str) -> int:
-        """Drop every chunk of one file and rebuild both indexes."""
-        keep = [c for c in self.chunks if c.source != source]
-        removed = len(self.chunks) - len(keep)
-        if removed:
-            self.chunks, self._faiss, self._bm25 = [], None, None
-            self.add(keep)
-        return removed
 
     def _rebuild_bm25(self) -> None:
         # BM25 statistics depend on the whole corpus, so it is rebuilt on change.

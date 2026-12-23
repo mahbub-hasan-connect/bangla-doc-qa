@@ -1,10 +1,11 @@
+import numpy as np
 import pytest
 
 from bangla_doc_qa.config import Settings
 from bangla_doc_qa.pipeline import RAGPipeline, parse_rewrite
 from bangla_doc_qa.prompts import NOT_FOUND_MESSAGES
 from bangla_doc_qa.schemas import Answer
-from tests.conftest import FakeEmbedder, FakeLLM
+from tests.conftest import SAMPLES, FakeEmbedder, FakeLLM
 
 
 def test_answer_maps_citation_numbers_to_file_and_page(
@@ -54,8 +55,6 @@ def test_empty_index_answers_not_found_without_calling_llm(
 
 
 def test_missing_llm_gives_clear_error(settings: Settings) -> None:
-    from tests.conftest import SAMPLES
-
     p = RAGPipeline(settings, FakeEmbedder(), llm=None)
     p.add_pdf(SAMPLES / "internship_policy_en.pdf")
     with pytest.raises(RuntimeError, match="BDQA_LLM_API_KEY"):
@@ -134,8 +133,6 @@ def test_empty_llm_reply_is_not_reported_as_not_found(
 
 
 def test_indexed_pdf_is_kept_for_download(pipeline: RAGPipeline) -> None:
-    from tests.conftest import SAMPLES
-
     pipeline.add_pdf(SAMPLES / "exam_notice_bn.pdf")
     stored = pipeline.stored_documents()
     assert [p.name for p in stored] == ["exam_notice_bn.pdf"]
@@ -148,8 +145,6 @@ def test_document_path_cannot_escape_files_dir(pipeline: RAGPipeline) -> None:
 
 
 def test_backfill_copies_missing_originals(pipeline: RAGPipeline) -> None:
-    from tests.conftest import SAMPLES
-
     pipeline.add_pdf(SAMPLES / "exam_notice_bn.pdf")
     pipeline.document_path("exam_notice_bn.pdf").unlink()
     pipeline.backfill_documents([SAMPLES])
@@ -170,8 +165,6 @@ def test_repeated_question_is_answered_from_cache(
 def test_cache_is_cleared_when_documents_change(
     loaded_pipeline: RAGPipeline, fake_llm: FakeLLM
 ) -> None:
-    from tests.conftest import SAMPLES
-
     fake_llm.reply = "No stipend [1]."
     loaded_pipeline.ask("Stipend?")
     calls = len(fake_llm.calls)
@@ -203,7 +196,6 @@ def test_factory_rebuilds_index_when_embedding_model_changes(
     settings: Settings, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     from bangla_doc_qa import factory
-    from tests.conftest import SAMPLES
 
     # An index built with one embedder...
     old = RAGPipeline(settings, FakeEmbedder(), FakeLLM())
@@ -220,3 +212,51 @@ def test_factory_rebuilds_index_when_embedding_model_changes(
     pipeline = factory.build_pipeline(settings, need_llm=False)
     assert pipeline.index.embedder.name == "api:new-model"
     assert pipeline.index.sources == ["internship_policy_en.pdf"]
+
+
+class FlakyEmbedder(FakeEmbedder):
+    """Works until `fail` is set, then behaves like an API that is rate-limited."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.fail = False
+        self.embedded: list[str] = []
+
+    def embed_passages(self, texts: list[str]) -> np.ndarray:
+        if self.fail:
+            raise RuntimeError("429 rate limited")
+        self.embedded.extend(texts)
+        return super().embed_passages(texts)
+
+
+def test_failed_reupload_keeps_every_document(settings: Settings) -> None:
+    embedder = FlakyEmbedder()
+    p = RAGPipeline(settings, embedder, FakeLLM())
+    p.add_files(sorted(SAMPLES.glob("*.pdf")))
+    before = [c.id for c in p.index.chunks]
+
+    embedder.fail = True
+    with pytest.raises(RuntimeError, match="429"):
+        p.add_file(SAMPLES / "exam_notice_bn.pdf")
+    p.save()  # the web app saves after every upload, even a failed one
+
+    assert [c.id for c in p.index.chunks] == before
+    fresh = RAGPipeline(settings, FakeEmbedder(), FakeLLM())
+    assert fresh.load_if_exists()
+    assert [c.id for c in fresh.index.chunks] == before
+
+
+def test_reupload_embeds_only_the_new_file_and_search_still_works(settings: Settings) -> None:
+    embedder = FlakyEmbedder()
+    p = RAGPipeline(settings, embedder, FakeLLM())
+    p.add_files(sorted(SAMPLES.glob("*.pdf")))
+    total = len(p.index)
+
+    embedder.embedded.clear()
+    added = p.add_file(SAMPLES / "exam_notice_bn.pdf")
+
+    assert len(embedder.embedded) == added
+    assert len(p.index) == total
+    # Each chunk must still line up with its own vector.
+    for position, chunk in enumerate(p.index.chunks):
+        assert p.index.search_vector(chunk.text, 1)[0][0] == position
