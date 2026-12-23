@@ -27,3 +27,6 @@ storage/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Downloaded by scripts/download_notices.py
+data/real_notices/
