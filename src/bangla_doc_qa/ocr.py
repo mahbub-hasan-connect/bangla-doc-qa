@@ -13,6 +13,8 @@ from typing import Any, Protocol
 
 from openai import OpenAI
 
+from bangla_doc_qa.ratelimit import wait_out_rate_limit
+
 logger = logging.getLogger(__name__)
 
 OCR_PROMPT = """Transcribe all text in this image exactly as written.
@@ -69,5 +71,5 @@ class VisionLLMOCR:
         }
         if self._reasoning_effort:
             params["reasoning_effort"] = self._reasoning_effort
-        response = self._client.chat.completions.create(**params)
+        response = wait_out_rate_limit(lambda: self._client.chat.completions.create(**params))
         return (response.choices[0].message.content or "").strip()

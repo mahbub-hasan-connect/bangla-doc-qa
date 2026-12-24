@@ -1,0 +1,3540 @@
+{
+  "retrieval": [
+    {
+      "config": "BM25 only",
+      "questions": 78,
+      "recall": {
+        "1": 0.5897435897435898,
+        "3": 0.6282051282051282,
+        "5": 0.6282051282051282
+      },
+      "precision": {
+        "1": 0.5897435897435898,
+        "3": 0.20940170940170952,
+        "5": 0.1256410256410256
+      },
+      "mrr": 0.6089743589743589,
+      "map": 0.6089743589743589,
+      "per_question": [
+        {
+          "id": "bn01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bn03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn14",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn15",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn16",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn17",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn18",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en01",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en11",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en13",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x01",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x02",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x03",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x06",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x07",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x08",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x09",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x10",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x04",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x05",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x11",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x12",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x13",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x14",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "x15",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "m01",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m02",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m03",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m04",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m05",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m06",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl01",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl02",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl03",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl04",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl05",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl06",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl07",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl08",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl09",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl10",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl11",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl12",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl13",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl14",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl15",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl16",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl17",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl18",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl19",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl20",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl21",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        },
+        {
+          "id": "bl22",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        }
+      ]
+    },
+    {
+      "config": "Vector only",
+      "questions": 78,
+      "recall": {
+        "1": 0.8076923076923077,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "precision": {
+        "1": 0.8076923076923077,
+        "3": 0.33333333333333304,
+        "5": 0.1999999999999997
+      },
+      "mrr": 0.9038461538461539,
+      "map": 0.9038461538461539,
+      "per_question": [
+        {
+          "id": "bn01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bn11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bn12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn14",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn15",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn16",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn17",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn18",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en01",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en02",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en03",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en04",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en09",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en10",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en11",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en12",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en13",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x01",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x02",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x03",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x06",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x07",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x08",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x09",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x10",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x04",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x05",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x11",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x12",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x13",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x14",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x15",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m01",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m02",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m03",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m04",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m05",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m06",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl01",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl02",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl03",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl04",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl05",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl06",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl07",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl08",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl09",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl10",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl11",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl12",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl13",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl14",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl15",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl16",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl17",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl18",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl19",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl20",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl21",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl22",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "config": "Hybrid (RRF)",
+      "questions": 78,
+      "recall": {
+        "1": 0.8076923076923077,
+        "3": 0.9615384615384616,
+        "5": 1.0
+      },
+      "precision": {
+        "1": 0.8076923076923077,
+        "3": 0.32051282051282026,
+        "5": 0.1999999999999997
+      },
+      "mrr": 0.892094017094017,
+      "map": 0.8920940170940173,
+      "per_question": [
+        {
+          "id": "bn01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bn03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn14",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn15",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn16",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn17",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn18",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en01",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en11",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en13",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x01",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x02",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x03",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x06",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x07",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x08",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x09",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 3
+        },
+        {
+          "id": "x10",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x04",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x05",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 4
+        },
+        {
+          "id": "x11",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x12",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x13",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x14",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 4
+        },
+        {
+          "id": "x15",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 4
+        },
+        {
+          "id": "m01",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m02",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m03",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m04",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m05",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m06",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl01",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl02",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl03",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl04",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl05",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl06",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl07",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl08",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl09",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl10",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl11",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl12",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl13",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl14",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl15",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl16",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl17",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl18",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl19",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl20",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl21",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl22",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "config": "Hybrid + Banglish rewrite",
+      "questions": 78,
+      "recall": {
+        "1": 0.8076923076923077,
+        "3": 0.9615384615384616,
+        "5": 1.0
+      },
+      "precision": {
+        "1": 0.8076923076923077,
+        "3": 0.32051282051282026,
+        "5": 0.1999999999999997
+      },
+      "mrr": 0.892094017094017,
+      "map": 0.8920940170940173,
+      "per_question": [
+        {
+          "id": "bn01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bn03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn14",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn15",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn16",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn17",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bn18",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en01",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en02",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en03",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en04",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en05",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en06",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en07",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en08",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en09",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en10",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en11",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en12",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "en13",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "en17",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x01",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x02",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x03",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x06",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x07",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x08",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x09",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 3
+        },
+        {
+          "id": "x10",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "x04",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x05",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 4
+        },
+        {
+          "id": "x11",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x12",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x13",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "x14",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 4
+        },
+        {
+          "id": "x15",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 4
+        },
+        {
+          "id": "m01",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m02",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m03",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m04",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m05",
+          "tags": [
+            "en",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "m06",
+          "tags": [
+            "bn",
+            "mixed-doc"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl01",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl02",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl03",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl04",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl05",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl06",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl07",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl08",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl09",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl10",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl11",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl12",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl13",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl14",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl15",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl16",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl17",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl18",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl19",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl20",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "bl21",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "bl22",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ],
+  "mcnemar": [
+    {
+      "a": "Hybrid (RRF)",
+      "b": "BM25 only",
+      "only_a": 26,
+      "only_b": 0,
+      "p_value": 2.9802322387695312e-08
+    },
+    {
+      "a": "Hybrid (RRF)",
+      "b": "Vector only",
+      "only_a": 0,
+      "only_b": 3,
+      "p_value": 0.25
+    },
+    {
+      "a": "Hybrid + Banglish rewrite",
+      "b": "Hybrid (RRF)",
+      "only_a": 0,
+      "only_b": 0,
+      "p_value": 1.0
+    }
+  ],
+  "answers": {
+    "answerable": 78,
+    "unanswerable": 15,
+    "accuracy": 0.9871794871794872,
+    "overall_accuracy": 0.989247311827957,
+    "citation_accuracy": 1.0,
+    "mean_f1": 0.6630273677877059,
+    "answerable_answered": 78,
+    "answerable_not_found": 0,
+    "unanswerable_answered": 0,
+    "unanswerable_not_found": 15,
+    "not_found_precision": 1.0,
+    "not_found_recall": 1.0,
+    "not_found_f1": 1.0,
+    "errors": 0,
+    "per_question": [
+      {
+        "id": "bn01",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7368421052631579,
+        "answer": "স্নাতক প্রথম বর্ষের বার্ষিক পরীক্ষা ১৫ জানুয়ারি ২০২৭ তারিখ থেকে শুরু হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn02",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "পরীক্ষার ফি ১,২০০ টাকা [1]।",
+        "error": null
+      },
+      {
+        "id": "bn03",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.631578947368421,
+        "answer": "বিলম্ব ফিসহ ফরম পূরণের শেষ তারিখ ২৭ ডিসেম্বর ২০২৬ [1]।",
+        "error": null
+      },
+      {
+        "id": "bn04",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7142857142857143,
+        "answer": "প্রবেশপত্র বিভাগীয় অফিস থেকে সংগ্রহ করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn05",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "না, পরীক্ষার হলে মোবাইল ফোন সম্পূর্ণ নিষিদ্ধ [1]।",
+        "error": null
+      },
+      {
+        "id": "bn06",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5714285714285714,
+        "answer": "পরীক্ষায় অংশগ্রহণের জন্য ন্যূনতম ৭৫% ক্লাস উপস্থিতি থাকতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn07",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8571428571428571,
+        "answer": "পরীক্ষার ফলাফল মার্চ ২০২৭-এর শেষ সপ্তাহে বিশ্ববিদ্যালয়ের ওয়েবসাইটে প্রকাশ করা হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn08",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8333333333333333,
+        "answer": "পুনঃনিরীক্ষণের ফি প্রতি বিষয়ের জন্য ৩০০ টাকা [1]।",
+        "error": null
+      },
+      {
+        "id": "bn09",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.9333333333333333,
+        "answer": "বার্ষিক পরীক্ষা ১০ ফেব্রুয়ারি ২০২৭ তারিখে শেষ হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn10",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8,
+        "answer": "পরীক্ষা প্রতিদিন সকাল ১০টা থেকে দুপুর ১টা পর্যন্ত অনুষ্ঠিত হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn11",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7777777777777778,
+        "answer": "পরীক্ষাথীদের পরীক্ষা শুরুর অন্তত ৩০ মিনিট আগে কেন্দ্রে উপস্থিত থাকতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn12",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "বিলম্ব ফি ৫০০ টাকা [1]।",
+        "error": null
+      },
+      {
+        "id": "bn13",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "পরীক্ষার ফি অনলাইনে বিকাশ বা নগদের মাধ্যমে পরিশোধ করতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn14",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8571428571428571,
+        "answer": "হ্যাঁ, পরীক্ষায় শুধুমাত্র সাধারণ ক্যালকুলেটর ব্যবহার করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn15",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7692307692307693,
+        "answer": "অসদুপায় অবলম্বনকারী শিক্ষার্থীর পরীক্ষা বাতিল করা হবে এবং তাকে এক বছরের জন্য বহিষ্কার করা হতে পারে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn16",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5333333333333333,
+        "answer": "প্রবেশপত্র ৫ জানুয়ারি ২০২৭ থেকে বিভাগীয় অফিস থেকে সংগ্রহ করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn17",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "পুনঃনিরীক্ষণের জন্য ফলাফল প্রকাশের ১৫ দিনের মধ্যে আবেদন করতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bn18",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7499999999999999,
+        "answer": "পরীক্ষা নিয়ন্ত্রকের দপ্তরে কর্মদিবসে সকাল ৯টা থেকে বিকেল ৪টা পর্যন্ত যোগাযোগ করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "en01",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.625,
+        "answer": "The minimum CGPA to be eligible for an internship is 2.75 [1].",
+        "error": null
+      },
+      {
+        "id": "en02",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4,
+        "answer": "An internship must last at least 8 weeks and include a minimum of 240 working hours [1].",
+        "error": null
+      },
+      {
+        "id": "en03",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8181818181818181,
+        "answer": "Yes, remote internships are accepted if the host organisation provides a named supervisor [1].",
+        "error": null
+      },
+      {
+        "id": "en04",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5454545454545454,
+        "answer": "A completed internship is worth 3 credit hours [1].",
+        "error": null
+      },
+      {
+        "id": "en05",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6153846153846153,
+        "answer": "20% of the grade comes from the oral presentation [1].",
+        "error": null
+      },
+      {
+        "id": "en06",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "No, the university does not pay a stipend [1].",
+        "error": null
+      },
+      {
+        "id": "en07",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6956521739130436,
+        "answer": "The Career Development Office is open Sunday to Thursday from 9 AM to 5 PM [1].",
+        "error": null
+      },
+      {
+        "id": "en08",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7499999999999999,
+        "answer": "An internship must include a minimum of 240 working hours [1].",
+        "error": null
+      },
+      {
+        "id": "en09",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5555555555555556,
+        "answer": "Students become eligible for an internship after completing at least 90 credit hours [1].",
+        "error": null
+      },
+      {
+        "id": "en10",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6153846153846153,
+        "answer": "Students must submit the internship approval form to their department at least two weeks before the internship starts [1].",
+        "error": null
+      },
+      {
+        "id": "en11",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6363636363636364,
+        "answer": "The internship approval form must be signed by the host supervisor and the faculty advisor [1].",
+        "error": null
+      },
+      {
+        "id": "en12",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.21428571428571425,
+        "answer": "An internship is graded as pass or fail, which is based on the supervisor evaluation (50%), the final report (30%), and an oral presentation (20%) [1].",
+        "error": null
+      },
+      {
+        "id": "en13",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "The final report must be between 3,000 and 5,000 words [1].",
+        "error": null
+      },
+      {
+        "id": "en14",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7000000000000001,
+        "answer": "The final report must be submitted within 30 days after the internship ends [1].",
+        "error": null
+      },
+      {
+        "id": "en15",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8235294117647058,
+        "answer": "Late reports lose 10% of the report mark per week [1].",
+        "error": null
+      },
+      {
+        "id": "en16",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.19999999999999998,
+        "answer": "The supervisor evaluation accounts for 50% of the grade [1].",
+        "error": null
+      },
+      {
+        "id": "en17",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "Yes, students may accept a stipend from the host organisation [1].",
+        "error": null
+      },
+      {
+        "id": "x01",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.9333333333333333,
+        "answer": "The annual exam starts on 15 January 2027 [1].",
+        "error": null
+      },
+      {
+        "id": "x02",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.2962962962962963,
+        "answer": "No, smartwatches are not allowed in the exam hall as they are strictly prohibited along with mobile phones and other electronic devices [1].",
+        "error": null
+      },
+      {
+        "id": "x03",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5333333333333333,
+        "answer": "The fee for re-checking results is 300 Taka per subject [1].",
+        "error": null
+      },
+      {
+        "id": "x06",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "The exam fee is 1,200 taka [1].",
+        "error": null
+      },
+      {
+        "id": "x07",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.24,
+        "answer": "A minimum of 75% class attendance is required for a student to be considered eligible to participate in the exam [1].",
+        "error": null
+      },
+      {
+        "id": "x08",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5714285714285715,
+        "answer": "The results will be published on the university's website [1].",
+        "error": null
+      },
+      {
+        "id": "x09",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.3157894736842105,
+        "answer": "The last date to fill in the form without a late fee is 20 December 2026 [1].",
+        "error": null
+      },
+      {
+        "id": "x10",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": false,
+        "cited": true,
+        "f1": 0.5714285714285715,
+        "answer": "Admit cards can be collected starting from January 5, 2027 [1].",
+        "error": null
+      },
+      {
+        "id": "x04",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "ইন্টার্নশিপের চূড়ান্ত রিপোর্ট ৩,০০০ থেকে ৫,০০০ শব্দের মধ্যে হতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "x05",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6153846153846153,
+        "answer": "ইন্টার্নশিপের জন্য অন্তত ৯০ ক্রেডিট আওয়ার সম্পন্ন করতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "x11",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "ইন্টার্নশিপের জন্য ন্যূনতম সিজিপিএ হলো ২.৭৫ [1]।",
+        "error": null
+      },
+      {
+        "id": "x12",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4444444444444444,
+        "answer": "ইন্টার্নশিপ কমপক্ষে ৮ সপ্তাহের হতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "x13",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8333333333333334,
+        "answer": "বিশ্ববিদ্যালয় ইন্টার্নদের কোনো ভাতা দেয় না [1]।",
+        "error": null
+      },
+      {
+        "id": "x14",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7777777777777778,
+        "answer": "দেরিতে রিপোর্ট জমা দিলে প্রতি সপ্তাহে রিপোর্টের নম্বরের ১০% কাটা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "x15",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7692307692307693,
+        "answer": "ক্যারিয়ার ডেভেলপমেন্ট অফিস রবিবার থেকে বৃহস্পতিবার সকাল ৯টা থেকে বিকেল ৫টা পর্যন্ত খোলা থাকে [1]।",
+        "error": null
+      },
+      {
+        "id": "m01",
+        "tags": [
+          "bn",
+          "mixed-doc"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6363636363636364,
+        "answer": "শীতকালীন ছুটি উপলক্ষে ২৫ ডিসেম্বর ২০২৬ থেকে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত সকল দপ্তর বন্ধ থাকবে [1]।",
+        "error": null
+      },
+      {
+        "id": "m02",
+        "tags": [
+          "en",
+          "mixed-doc"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5555555555555556,
+        "answer": "From 1 January 2027, office hours will be 8 AM to 3 PM [1].",
+        "error": null
+      },
+      {
+        "id": "m03",
+        "tags": [
+          "bn",
+          "mixed-doc"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6153846153846153,
+        "answer": "হ্যাঁ, ছুটির সময়েও হেল্পলাইন খোলা থাকবে [1]।",
+        "error": null
+      },
+      {
+        "id": "m04",
+        "tags": [
+          "en",
+          "mixed-doc"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6,
+        "answer": "Friday and Saturday are the weekly holidays [1].",
+        "error": null
+      },
+      {
+        "id": "m05",
+        "tags": [
+          "en",
+          "mixed-doc"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5217391304347826,
+        "answer": "All offices will be closed from 25 December 2026 to 31 December 2026 for the winter holidays [1].",
+        "error": null
+      },
+      {
+        "id": "m06",
+        "tags": [
+          "bn",
+          "mixed-doc"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6153846153846153,
+        "answer": "নতুন অফিস সময় ১ জানুয়ারি ২০২৭ থেকে কার্যকর হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl01",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7368421052631579,
+        "answer": "স্নাতক প্রথম বর্ষের বার্ষিক পরীক্ষা ১৫ জানুয়ারি ২০২৭ তারিখ থেকে শুরু হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl02",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "পরীক্ষার ফি ১,২০০ টাকা [1]।",
+        "error": null
+      },
+      {
+        "id": "bl03",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.2857142857142857,
+        "answer": "ফরম পূরণের শেষ তারিখ ২০ ডিসেম্বর ২০২৬ এবং বিলম্ব ফিসহ ২৭ ডিসেম্বর ২০২৬ পর্যন্ত ফরম পূরণ করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl04",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6,
+        "answer": "প্রবেশপত্র বিভাগীয় অফিস থেকে সংগ্রহ করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl05",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7272727272727272,
+        "answer": "পরীক্ষার হলে মোবাইল ফোন সম্পূর্ণ নিষিদ্ধ [1]।",
+        "error": null
+      },
+      {
+        "id": "bl06",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.46153846153846156,
+        "answer": "পরীক্ষায় অংশগ্রহণের জন্য ন্যূনতম ৭৫% ক্লাস উপস্থিতি থাকতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl07",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5882352941176471,
+        "answer": "পরীক্ষার ফলাফল মার্চ ২০২৭-এর শেষ সপ্তাহে বিশ্ববিদ্যালয়ের ওয়েবসাইটে প্রকাশ করা হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl08",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5,
+        "answer": "খাতা পুনর্নিরীক্ষণের ফি প্রতি বিষয়ের জন্য ৩০০ টাকা [1]।",
+        "error": null
+      },
+      {
+        "id": "bl09",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 1.0,
+        "answer": "বিলম্ব ফি ৫০০ টাকা [1]।",
+        "error": null
+      },
+      {
+        "id": "bl10",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7142857142857143,
+        "answer": "হ্যাঁ, পরীক্ষায় শুধুমাত্র সাধারণ ক্যালকুলেটর ব্যবহার করা যাবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl11",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.72,
+        "answer": "অসদুপায় অবলম্বনকারী শিক্ষার্থীর পরীক্ষা বাতিল করা হবে এবং তাকে এক বছরের জন্য বহিষ্কার করা হতে পারে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl12",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "ইন্টার্নশিপের জন্য ন্যূনতম সিজিপিএ ২.৭৫ লাগবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl13",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "ইন্টার্নশিপ কমপক্ষে ৮ সপ্তাহ হতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl14",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.47058823529411764,
+        "answer": "হ্যাঁ, রিমোট ইন্টার্নশিপ অনুমোদিত যদি হোস্ট সংস্থা একজন নির্দিষ্ট সুপারভাইজার প্রদান করে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl15",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5,
+        "answer": "ইন্টারশিপে ৩ ক্রেডিট পাওয়া যায় [1]।",
+        "error": null
+      },
+      {
+        "id": "bl16",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.46153846153846156,
+        "answer": "ফাইনাল রিপোর্ট ৩,০০০ থেকে ৫,০০০ শব্দের মধ্যে হতে হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl17",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6,
+        "answer": "বিশ্ববিদ্যালয় কোনো স্টাইপেন্ড দেয় না [1]।",
+        "error": null
+      },
+      {
+        "id": "bl18",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7692307692307693,
+        "answer": "ক্যারিয়ার ডেভেলপমেন্ট অফিস রবিবার থেকে বৃহস্পতিবার সকাল ৯টা থেকে বিকেল ৫টা পর্যন্ত খোলা থাকে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl19",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5714285714285715,
+        "answer": "শীতকালীন ছুটি ২৫ ডিসেম্বর ২০২৬ থেকে শুরু হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "bl20",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6363636363636364,
+        "answer": "১ জানুয়ারি ২০২৭ থেকে নতুন অফিস সময় হবে সকাল ৮টা থেকে বিকেল ৩টা [1]।",
+        "error": null
+      },
+      {
+        "id": "bl21",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5,
+        "answer": "শুক্রবার এবং শনিবার সাপ্তাহিক ছুটি [1]।",
+        "error": null
+      },
+      {
+        "id": "bl22",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.8,
+        "answer": "হ্যাঁ, ছুটির সময়েও হেল্পলাইন খোলা থাকবে [1]।",
+        "error": null
+      },
+      {
+        "id": "u01",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u02",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u03",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u04",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u05",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u06",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u07",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u08",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u09",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u10",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u11",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u12",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u13",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "u14",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "u15",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      }
+    ]
+  }
+}

@@ -12,6 +12,7 @@ import time
 from collections import OrderedDict
 from collections.abc import Iterable, Iterator
 from pathlib import Path
+from threading import Lock
 
 from bangla_doc_qa.chunking import chunk_pages
 from bangla_doc_qa.config import Settings
@@ -108,6 +109,8 @@ class RAGPipeline:
         self._answer_cache: LRUCache[tuple[int, str], Answer] = LRUCache(settings.cache_size)
         self._rewrite_cache: LRUCache[str, tuple[str, str]] = LRUCache(settings.cache_size)
         self._index_version = 0
+        # One upload changes the index at a time; questions do not wait for it.
+        self._write_lock = Lock()
         self.index = index or HybridIndex(embedder)
         self.retriever = HybridRetriever(
             self.index,
@@ -150,7 +153,8 @@ class RAGPipeline:
         chunks = chunk_pages(
             pages, chunk_size=self.settings.chunk_size, overlap=self.settings.chunk_overlap
         )
-        added = self.index.replace_source(name, chunks)
+        with self._write_lock:
+            added = self.index.replace_source(name, chunks)
         self._index_version += 1
         # Keep the original so the UI can offer it for download and open cited pages.
         path = self.document_path(name)
@@ -191,7 +195,8 @@ class RAGPipeline:
     add_pdfs = add_files
 
     def save(self) -> None:
-        self.index.save(self.settings.index_dir)
+        with self._write_lock:
+            self.index.save(self.settings.index_dir)
 
     def load_if_exists(self) -> bool:
         if (self.settings.index_dir / META_FILE).exists():
@@ -284,7 +289,7 @@ class RAGPipeline:
             search_query[:200],
             [f"{c.chunk.source} p{c.chunk.page}" for c in contexts],
         )
-        return self.llm, build_user_prompt(llm_question, contexts), contexts, language
+        return self.llm, build_user_prompt(llm_question, contexts, language), contexts, language
 
     def prepare_query(
         self, question: str, language: str, *, rewrite: bool | None = None
@@ -364,9 +369,11 @@ class RAGPipeline:
             n = int(match.group(1))
             if 1 <= n <= len(contexts) and n not in cited:
                 cited.append(n)
-        # Hide markers that point to passages that don't exist (hallucinated citations).
+        # Renumber the markers to match the source list below the answer, and drop markers
+        # that point to passages that don't exist (hallucinated citations).
+        position = {n: i for i, n in enumerate(cited, start=1)}
         text = _CITATION_RE.sub(
-            lambda m: m.group(0) if 1 <= int(m.group(1)) <= len(contexts) else "", raw
+            lambda m: f"[{position[int(m.group(1))]}]" if int(m.group(1)) in position else "", raw
         ).strip()
 
         citations = [

@@ -39,10 +39,19 @@ NOT_FOUND_MESSAGES = {
 }
 
 
-def build_user_prompt(question: str, contexts: list[RetrievedChunk]) -> str:
+# Repeated after the passages: a reminder there works better than a rule in the system
+# prompt alone, which models forget when all the passages are in the other language.
+ANSWER_LANGUAGE = {"bn": "Bangla script (বাংলা)", "en": "English"}
+
+
+def build_user_prompt(question: str, contexts: list[RetrievedChunk], language: str) -> str:
     blocks = [
         f"[{n}] (source: {rc.chunk.source}, page {rc.chunk.page})\n{rc.chunk.text}"
         for n, rc in enumerate(contexts, start=1)
     ]
     joined = "\n\n".join(blocks)
-    return f"Context passages:\n\n{joined}\n\nQuestion: {question}\nAnswer:"
+    return (
+        f"Context passages:\n\n{joined}\n\nQuestion: {question}\n\n"
+        f"Write the answer in {ANSWER_LANGUAGE[language]}, even if the passages are in another "
+        f"language. If they do not contain the answer, reply with exactly {NOT_FOUND}.\nAnswer:"
+    )

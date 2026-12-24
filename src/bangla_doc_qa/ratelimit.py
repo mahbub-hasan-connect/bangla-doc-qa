@@ -1,10 +1,37 @@
-"""A tiny sliding-window rate limiter, so a public demo can't burn through the API quota."""
+"""Rate limits: ours, so a public demo can't burn through the API quota, and the provider's."""
 
 from __future__ import annotations
 
+import logging
 import time
 from collections import deque
+from collections.abc import Callable
 from threading import Lock
+
+from openai import RateLimitError
+
+logger = logging.getLogger(__name__)
+
+# Per-minute limits reset within a minute, so these waits are enough to get past them.
+UPLOAD_WAITS = (10.0, 20.0, 40.0)
+
+
+def wait_out_rate_limit[T](call: Callable[[], T], waits: tuple[float, ...] = UPLOAD_WAITS) -> T:
+    """Run `call`, and if the API says "too many requests" (429), wait and try again.
+
+    For uploads only: a large PDF needs more calls than a free tier allows in a minute,
+    and a slow upload beats a failed one. Questions fail fast instead.
+    """
+    for wait in waits:
+        try:
+            return call()
+        except RateLimitError as exc:
+            # Gemini says "requests per day" when the daily quota is gone. Waiting can't help.
+            if "per day" in str(exc).lower():
+                raise
+            logger.warning("API rate limit reached; waiting %.0f seconds", wait)
+            time.sleep(wait)
+    return call()
 
 
 class RateLimiter:

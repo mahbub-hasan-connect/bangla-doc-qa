@@ -1,4 +1,4 @@
-"""Publish the web app to a free Hugging Face Space, in one step.
+"""Publish the web app to a Hugging Face Space (needs a paid plan), in one step.
 
 Run from the project folder, after `uvx --from huggingface_hub hf auth login`:
 

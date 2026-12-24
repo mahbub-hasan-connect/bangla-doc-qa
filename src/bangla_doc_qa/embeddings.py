@@ -12,6 +12,9 @@ from typing import Protocol
 import numpy as np
 from numpy.typing import NDArray
 from openai import BadRequestError, OpenAI
+from openai.types import CreateEmbeddingResponse
+
+from bangla_doc_qa.ratelimit import UPLOAD_WAITS, wait_out_rate_limit
 
 Vectors = NDArray[np.float32]
 
@@ -113,14 +116,19 @@ class APIEmbedder:
         return np.stack([self._query_cache[t] for t in texts]).astype(np.float32)
 
     def embed_passages(self, texts: list[str]) -> Vectors:
-        return self._encode(texts)
+        return self._encode(texts, waits=UPLOAD_WAITS)
 
-    def _encode(self, texts: list[str]) -> Vectors:
+    def _create(self, batch: list[str], waits: tuple[float, ...]) -> CreateEmbeddingResponse:
+        return wait_out_rate_limit(
+            lambda: self._client.embeddings.create(model=self._model, input=batch), waits
+        )
+
+    def _encode(self, texts: list[str], waits: tuple[float, ...] = ()) -> Vectors:
         rows: list[list[float]] = []
         for i in range(0, len(texts), self.batch_size):
             batch = texts[i : i + self.batch_size]
             try:
-                response = self._client.embeddings.create(model=self._model, input=batch)
+                response = self._create(batch, waits)
                 data = list(response.data)
                 # OpenAI returns an index per item, possibly out of order; Gemini
                 # returns them in order with index=None, so only sort when present.
@@ -133,7 +141,7 @@ class APIEmbedder:
                 # Some providers reject batched input; fall back to one text per call.
                 logger.warning("Batched embedding rejected; embedding one text at a time")
                 for text in batch:
-                    one = self._client.embeddings.create(model=self._model, input=[text])
+                    one = self._create([text], waits)
                     rows.append(one.data[0].embedding)
         vectors = np.asarray(rows, dtype=np.float32)
         # Normalise so the inner product in FAISS equals cosine similarity.

@@ -1,0 +1,1345 @@
+{
+  "retrieval": [
+    {
+      "config": "BM25 only",
+      "questions": 29,
+      "recall": {
+        "1": 0.6896551724137931,
+        "3": 0.8620689655172413,
+        "5": 0.8620689655172413
+      },
+      "precision": {
+        "1": 0.6896551724137931,
+        "3": 0.28735632183908033,
+        "5": 0.17241379310344834
+      },
+      "mrr": 0.7735632183908046,
+      "map": 0.7735632183908046,
+      "per_question": [
+        {
+          "id": "real01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real17",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real18",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real19",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real20",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real21",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real22",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real23",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real24",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real25",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "real26",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 10
+        },
+        {
+          "id": "real27",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": null
+        },
+        {
+          "id": "real28",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 3
+        },
+        {
+          "id": "real29",
+          "tags": [
+            "banglish"
+          ],
+          "rank": null
+        }
+      ]
+    },
+    {
+      "config": "Vector only",
+      "questions": 29,
+      "recall": {
+        "1": 0.896551724137931,
+        "3": 0.9655172413793104,
+        "5": 1.0
+      },
+      "precision": {
+        "1": 0.896551724137931,
+        "3": 0.32183908045977005,
+        "5": 0.2000000000000001
+      },
+      "mrr": 0.9379310344827586,
+      "map": 0.9379310344827586,
+      "per_question": [
+        {
+          "id": "real01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real17",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real18",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real19",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real20",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real21",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real22",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real23",
+          "tags": [
+            "en"
+          ],
+          "rank": 5
+        },
+        {
+          "id": "real24",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real25",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real26",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real27",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real28",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real29",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "config": "Hybrid (RRF)",
+      "questions": 29,
+      "recall": {
+        "1": 0.7931034482758621,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "precision": {
+        "1": 0.7931034482758621,
+        "3": 0.3333333333333333,
+        "5": 0.2000000000000001
+      },
+      "mrr": 0.896551724137931,
+      "map": 0.896551724137931,
+      "per_question": [
+        {
+          "id": "real01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real17",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real18",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real19",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real20",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real21",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real22",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real23",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real24",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real25",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real26",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real27",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real28",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real29",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "config": "Hybrid + Banglish rewrite",
+      "questions": 29,
+      "recall": {
+        "1": 0.8275862068965517,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "precision": {
+        "1": 0.8275862068965517,
+        "3": 0.3333333333333333,
+        "5": 0.2000000000000001
+      },
+      "mrr": 0.9137931034482759,
+      "map": 0.9137931034482759,
+      "per_question": [
+        {
+          "id": "real01",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real02",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real03",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real04",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real05",
+          "tags": [
+            "bn"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real06",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real07",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real08",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real09",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real10",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real11",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real12",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real13",
+          "tags": [
+            "bn"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real14",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real15",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real16",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real17",
+          "tags": [
+            "en"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real18",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real19",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real20",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real21",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real22",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real23",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real24",
+          "tags": [
+            "en"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real25",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real26",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real27",
+          "tags": [
+            "cross-lingual"
+          ],
+          "rank": 2
+        },
+        {
+          "id": "real28",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        },
+        {
+          "id": "real29",
+          "tags": [
+            "banglish"
+          ],
+          "rank": 1
+        }
+      ]
+    }
+  ],
+  "mcnemar": [
+    {
+      "a": "Hybrid (RRF)",
+      "b": "BM25 only",
+      "only_a": 4,
+      "only_b": 0,
+      "p_value": 0.125
+    },
+    {
+      "a": "Hybrid (RRF)",
+      "b": "Vector only",
+      "only_a": 1,
+      "only_b": 0,
+      "p_value": 1.0
+    },
+    {
+      "a": "Hybrid + Banglish rewrite",
+      "b": "Hybrid (RRF)",
+      "only_a": 0,
+      "only_b": 0,
+      "p_value": 1.0
+    }
+  ],
+  "answers": {
+    "answerable": 29,
+    "unanswerable": 3,
+    "accuracy": 0.9655172413793104,
+    "overall_accuracy": 0.96875,
+    "citation_accuracy": 0.9655172413793104,
+    "mean_f1": 0.4586509789770925,
+    "answerable_answered": 28,
+    "answerable_not_found": 1,
+    "unanswerable_answered": 0,
+    "unanswerable_not_found": 3,
+    "not_found_precision": 0.75,
+    "not_found_recall": 1.0,
+    "not_found_f1": 0.8571428571428571,
+    "errors": 0,
+    "per_question": [
+      {
+        "id": "real01",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6451612903225806,
+        "answer": "২০২৬ সালের রমজান মাসে ব্যাংকে লেনদেনের সময়সূচি হলো রবিবার থেকে বৃহস্পতিবার সকাল ৯:৩০ ঘটিকা হতে অপরাহ্ন ২:৩০ ঘটিকা পর্যন্ত [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real02",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6153846153846153,
+        "answer": "রমজান মাসে যোহরের নামাজের জন্য দুপুর ১:১৫ ঘটিকা হতে ১:৩০ ঘটিকা পর্যন্ত বিরতি নির্ধারণ করা হয়েছে [1].",
+        "error": null
+      },
+      {
+        "id": "real03",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7142857142857143,
+        "answer": "সোনালী ব্যাংকের ডাউনটাইম ২ দিন (প্রায় ৪৮ ঘন্টা) চলবে [1]।",
+        "error": null
+      },
+      {
+        "id": "real04",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6363636363636364,
+        "answer": "সোনালী ব্যাংকের নির্ধারিত ডাউনটাইম ১৫ অক্টোবর ২০২৬ (বৃহস্পতিবার) রাত ১২:০০ টা থেকে শুরু হবে [1]।",
+        "error": null
+      },
+      {
+        "id": "real05",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6428571428571429,
+        "answer": "পরিবর্তিত অফিস সময়সূচিতে Standing Lending Facility (SLF)-এর সময় দুপুর ২:৩০ ঘটিকা হতে বিকাল ৪:৩০ ঘটিকা পর্যন্ত [1]।",
+        "error": null
+      },
+      {
+        "id": "real06",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6666666666666666,
+        "answer": "পবিত্র রমজান মাসে Treasury Bill Auction-এর সময়সূচি হলো সকাল ৯:৩০ ঘটিকা হতে সকাল ১১:৩০ ঘটিকা [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real07",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.375,
+        "answer": "ন্যাশনাল ব্যাংক পিএলসি. এর “এনবিএল টুইন টাওয়ার” ইজারা দেওয়ার বিষয়ে সার্কুলার জারি হয়েছে [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real08",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.375,
+        "answer": "আসন্ন শারদীয় দুর্গাপূজা উপলক্ষে ২০২৬ সালের ২০ থেকে ২২ অক্টোবর (যথাক্রমে মঙ্গলবার, বুধবার ও বৃহস্পতিবার) ফাইন্যান্স কোম্পানিগুলোর সকল ব্যবসা কেন্দ্র, শাখা ও বুথ বন্ধ থাকবে [1]।",
+        "error": null
+      },
+      {
+        "id": "real09",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.34782608695652173,
+        "answer": "আসন্ন শারদীয় দুর্গাপূজা ২০২৬ উপলক্ষে আগামী ১৭ অক্টোবর ২০২৬ শনিবার ফাইনান্স কোম্পানিগুলোর সকল ব্যবসা কেন্দ্র, শাখা/বুথ খোলা থাকবে [1].",
+        "error": null
+      },
+      {
+        "id": "real10",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4444444444444445,
+        "answer": "প্রতি বছর ৭ নভেম্বর ‘জাতীয় বিপ্লব ও সংহতি দিবস’ উপলক্ষে সাধারণ ছুটি ঘোষিত হয়েছে [1][2][3]।",
+        "error": null
+      },
+      {
+        "id": "real11",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.42857142857142855,
+        "answer": "রপ্তানি বহুমুখীকরণ পুনঃঅর্থায়ন স্কিমের আকার ৩,০০০ (তিন হাজার) কোটি টাকা (আবর্তনশীল) [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real12",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.2666666666666667,
+        "answer": "রপ্তানি বহুমুখীকরণ স্কিমে PFI কর্তৃক গ্রাহক হতে আদায়যোগ্য সুদ/মুনাফার হার সর্বোচ্চ ৭% [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real13",
+        "tags": [
+          "bn"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7000000000000001,
+        "answer": "হ্যাঁ, উদ্যোগ কর্মসূচিতে বিদ্যমান ব্যবসায়িক ধারণার পাশাপাশি নতুন ব্যবসায়িক ধারণাও অনুরূপ প্রাধান্য পাবে [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real14",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.6,
+        "answer": "Victory Day is on 16 December 2027 [1].",
+        "error": null
+      },
+      {
+        "id": "real15",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.3076923076923077,
+        "answer": "There are 31 days of bank holidays in total in 2027 [1].",
+        "error": null
+      },
+      {
+        "id": "real16",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4444444444444445,
+        "answer": "The written test for the Professional Master of Disaster Management will be held on 11 December 2026 (Friday) at 10.00 am [1].",
+        "error": null
+      },
+      {
+        "id": "real17",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.33333333333333337,
+        "answer": "The duration of the written test will be 75 minutes [1].",
+        "error": null
+      },
+      {
+        "id": "real18",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4444444444444445,
+        "answer": "The viva voce is worth 25 marks [1].",
+        "error": null
+      },
+      {
+        "id": "real19",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.17391304347826084,
+        "answer": "The total number of seats for foreign nationals in undergraduate programs in a single academic session at DUET is 40 (Forty) [1][2].",
+        "error": null
+      },
+      {
+        "id": "real20",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4347826086956522,
+        "answer": "Non-SAARC foreign students pay US$ 500 (Five hundred) only per regular semester for undergraduate study at DUET [1].",
+        "error": null
+      },
+      {
+        "id": "real21",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.35294117647058826,
+        "answer": "Semester II classes for the MBA courses at DUET begin on June 07, 2026 [1].",
+        "error": null
+      },
+      {
+        "id": "real22",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.375,
+        "answer": "The exam for Supply Chain Strategy and Management is on 04-10-2026 [1].",
+        "error": null
+      },
+      {
+        "id": "real23",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.09523809523809523,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "real24",
+        "tags": [
+          "en"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4,
+        "answer": "Authorized Dealers must report foreign exchange transactions executed until 11:00 am before 11:30 am [1].",
+        "error": null
+      },
+      {
+        "id": "real25",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.7000000000000001,
+        "answer": "The Sonali Bank downtime ends on 17 October 2026 at 11:59 PM [1].",
+        "error": null
+      },
+      {
+        "id": "real26",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.5263157894736842,
+        "answer": "For Durga Puja 2026, finance companies will close from 20 to 22 October 2026 [1].",
+        "error": null
+      },
+      {
+        "id": "real27",
+        "tags": [
+          "cross-lingual"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4,
+        "answer": "ডুয়েটে আন্ডারগ্র্যাজুয়েট প্রোগ্রামে বিদেশি শিক্ষার্থীদের জন্য মোট আসন সংখ্যা ৪০ (চল্লিশ)টি [1]।",
+        "error": null
+      },
+      {
+        "id": "real28",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.4,
+        "answer": "রপ্তানি বহুমুখীকরণ খাতে পুনঃঅর্থায়ন স্কিমের আকার ৩,০০০ (তিন হাজার) কোটি টাকা (আবর্তনশীল) [1][2]।",
+        "error": null
+      },
+      {
+        "id": "real29",
+        "tags": [
+          "banglish"
+        ],
+        "answerable": true,
+        "found": true,
+        "correct": true,
+        "cited": true,
+        "f1": 0.45454545454545453,
+        "answer": "পবিত্র রমজান মাসে ব্যাংকের লেনদেনের সময়সূচি হলো সকাল ৯:৩০ ঘটিকা হতে অপরাহ্ন ২:৩০ ঘটিকা পর্যন্ত [1]।",
+        "error": null
+      },
+      {
+        "id": "real30",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "দুঃখিত, আপলোড করা নথিতে এই প্রশ্নের উত্তর পাওয়া যায়নি।",
+        "error": null
+      },
+      {
+        "id": "real31",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      },
+      {
+        "id": "real32",
+        "tags": [
+          "unanswerable"
+        ],
+        "answerable": false,
+        "found": false,
+        "correct": false,
+        "cited": false,
+        "f1": 0.0,
+        "answer": "Sorry, I couldn't find the answer to this question in the uploaded documents.",
+        "error": null
+      }
+    ]
+  }
+}

@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Annotated
 
 from fastapi import Depends, FastAPI, HTTPException, Request, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from pydantic import BaseModel, Field
 
 from bangla_doc_qa import __version__
@@ -80,7 +81,9 @@ def create_app(pipeline_factory: Callable[[], RAGPipeline]) -> FastAPI:
         # Parse in memory: no temporary file, so nothing to clean up (or to leave
         # locked on Windows) when the PDF is broken.
         try:
-            added = pipeline.add_file_bytes(data, source_name=name)
+            # In a thread: a large PDF can wait on the API rate limit for minutes, and
+            # other requests must still be answered.
+            added = await run_in_threadpool(pipeline.add_file_bytes, data, source_name=name)
         except Exception as exc:  # pymupdf and the OCR call raise several types
             raise HTTPException(422, f"Could not read file: {exc}") from exc
         pipeline.save()

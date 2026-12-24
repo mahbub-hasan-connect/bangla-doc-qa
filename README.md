@@ -10,7 +10,7 @@ policies, and ask questions in either language. The app answers in the language 
 question and cites the **file and page** each fact came from. When the documents don't
 contain the answer, it says so instead of guessing.
 
-> **Live demo:** _add your Hugging Face Space link here_
+> **Live demo:** _add your demo link here_
 
 Example of the kind of output it gives:
 
@@ -48,7 +48,7 @@ A: The annual exam starts on 15 January 2027 [1].
 - **Swappable LLM.** Any OpenAI-compatible API: Google Gemini (default, free tier), Groq,
   OpenRouter, OpenAI, or a local model with Ollama. Switching is a config change.
 - **Evaluation with an ablation.** 93 labelled questions (Bangla, English, cross-lingual,
-  Banglish and unanswerable). Recall/Precision@k, MRR, MAP, answer accuracy, token F1,
+  Banglish and unanswerable), plus 32 on 15 real public notices. Recall/Precision@k, MRR, MAP, answer accuracy, token F1,
   a "not found" confusion matrix, McNemar significance tests and a radar chart.
 - **Three interfaces.** Gradio web demo, FastAPI REST API with OpenAPI docs, and a CLI.
 - **Engineering basics.** uv lockfile, ruff, strict mypy, pytest (100+ tests, no network or
@@ -167,12 +167,127 @@ uploads don't change the scores. Raw per-question results go to
 [`eval/results/results.json`](eval/results/results.json).
 
 <!-- eval:start -->
-_Run `uv run bdqa eval --answers --update-readme` to fill in this section._
+Run with `uv run bdqa eval --answers --update-readme` on 93 labelled questions over the PDFs in the test set (answers by `gemini-3.5-flash-lite`, embeddings `api:gemini-embedding-001`).
+
+**Retrieval** (page level, no answer generation):
+
+| Setup | Recall@1 | Recall@3 | Recall@5 | Precision@1 | Precision@3 | MRR | MAP@10 |
+|---|---|---|---|---|---|---|---|
+| BM25 only | 0.59 | 0.63 | 0.63 | 0.59 | 0.21 | 0.61 | 0.61 |
+| Vector only | 0.81 | 1.00 | 1.00 | 0.81 | 0.33 | 0.90 | 0.90 |
+| Hybrid (RRF) | 0.81 | 0.96 | 1.00 | 0.81 | 0.32 | 0.89 | 0.89 |
+| Hybrid + Banglish rewrite | 0.81 | 0.96 | 1.00 | 0.81 | 0.32 | 0.89 | 0.89 |
+
+![Radar chart comparing the retrieval setups](eval/results/radar.svg)
+
+**Recall@3 by question type** (number of questions in brackets):
+
+| Setup | Bangla → Bangla doc (21) | English → English doc (20) | Cross-lingual (15) | Banglish (22) | Bilingual doc (6) |
+|---|---|---|---|---|---|
+| BM25 only | 1.00 | 1.00 | 0.00 | 0.36 | 1.00 |
+| Vector only | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| Hybrid (RRF) | 1.00 | 1.00 | 0.80 | 1.00 | 1.00 |
+| Hybrid + Banglish rewrite | 1.00 | 1.00 | 0.80 | 1.00 | 1.00 |
+
+**Is the difference real?** McNemar's exact test on the questions where two setups disagree:
+
+| Comparison (Recall@3) | Only A right | Only B right | p-value | Verdict |
+|---|---|---|---|---|
+| A: Hybrid (RRF) vs B: BM25 only | 26 | 0 | 0.000 | significant (p < 0.05) |
+| A: Hybrid (RRF) vs B: Vector only | 0 | 3 | 0.250 | could be chance |
+| A: Hybrid + Banglish rewrite vs B: Hybrid (RRF) | 0 | 0 | 1.000 | could be chance |
+
+**Answers** (full system, real LLM calls):
+
+| Metric | Value |
+|---|---|
+| Answer accuracy (78 answerable questions) | 0.99 |
+| Token F1 vs reference answers | 0.66 |
+| Citation accuracy (cites the right page) | 1.00 |
+| Overall accuracy (all 93 questions) | 0.99 |
+| "Not found" precision / recall / F1 | 1.00 / 1.00 / 1.00 |
+
+Confusion matrix (rows: truth, columns: what the app did):
+
+| | Answered | Said "not found" |
+|---|---|---|
+| Answerable | 78 | 0 |
+| Not in the documents | 0 | 15 |
 <!-- eval:end -->
 
-> The questions were written by me over fictional sample documents, so treat the numbers
-> as evidence about the design choices, not as a benchmark. Adding real notices would
-> make them more convincing.
+### On real public notices
+
+The sample PDFs are short and clean, so the same evaluation also runs on 15 real notices
+from Bangladesh Bank, the University of Dhaka and DUET, with 32 more questions in
+[`eval/real_notices/questions.jsonl`](eval/real_notices/questions.jsonl). Nine of the notices
+are in Bangla, and all nine have a garbled text layer, so those pages are read with OCR. The
+PDFs belong to their publishers, so a script downloads them instead of the repository
+keeping copies:
+
+```bash
+uv run python scripts/download_notices.py
+uv run bdqa eval --docs data/real_notices --eval-file eval/real_notices/questions.jsonl \
+    --out eval/real_notices/results --answers
+```
+
+Answers and OCR by `gemini-3.5-flash-lite`, embeddings by `gemini-embedding-001`.
+
+**Retrieval** (page level, no answer generation):
+
+| Setup | Recall@1 | Recall@3 | Recall@5 | Precision@1 | Precision@3 | MRR | MAP@10 |
+|---|---|---|---|---|---|---|---|
+| BM25 only | 0.69 | 0.86 | 0.86 | 0.69 | 0.29 | 0.77 | 0.77 |
+| Vector only | 0.90 | 0.97 | 1.00 | 0.90 | 0.32 | 0.94 | 0.94 |
+| Hybrid (RRF) | 0.79 | 1.00 | 1.00 | 0.79 | 0.33 | 0.90 | 0.90 |
+| Hybrid + Banglish rewrite | 0.83 | 1.00 | 1.00 | 0.83 | 0.33 | 0.91 | 0.91 |
+
+![Radar chart comparing the retrieval setups](eval/real_notices/results/radar.svg)
+
+**Recall@3 by question type** (number of questions in brackets):
+
+| Setup | Bangla → Bangla doc (13) | English → English doc (11) | Cross-lingual (3) | Banglish (2) |
+|---|---|---|---|---|
+| BM25 only | 1.00 | 1.00 | 0.00 | 0.50 |
+| Vector only | 1.00 | 0.91 | 1.00 | 1.00 |
+| Hybrid (RRF) | 1.00 | 1.00 | 1.00 | 1.00 |
+| Hybrid + Banglish rewrite | 1.00 | 1.00 | 1.00 | 1.00 |
+
+**Is the difference real?** McNemar's exact test on the questions where two setups disagree:
+
+| Comparison (Recall@3) | Only A right | Only B right | p-value | Verdict |
+|---|---|---|---|---|
+| A: Hybrid (RRF) vs B: BM25 only | 4 | 0 | 0.125 | could be chance |
+| A: Hybrid (RRF) vs B: Vector only | 1 | 0 | 1.000 | could be chance |
+| A: Hybrid + Banglish rewrite vs B: Hybrid (RRF) | 0 | 0 | 1.000 | could be chance |
+
+**Answers** (full system, real LLM calls):
+
+| Metric | Value |
+|---|---|
+| Answer accuracy (29 answerable questions) | 0.97 |
+| Token F1 vs reference answers | 0.46 |
+| Citation accuracy (cites the right page) | 0.97 |
+| Overall accuracy (all 32 questions) | 0.97 |
+| "Not found" precision / recall / F1 | 0.75 / 1.00 / 0.86 |
+
+Confusion matrix (rows: truth, columns: what the app did):
+
+| | Answered | Said "not found" |
+|---|---|---|
+| Answerable | 28 | 1 |
+| Not in the documents | 0 | 3 |
+
+**How to read these numbers**
+
+- Both runs used `gemini-3.5-flash-lite`, because the default `gemini-3.8-flash` was overloaded
+  at the time. Scores with another model will differ.
+- Vector search alone does about as well as hybrid search on both sets. The question sets are
+  too small to show that adding BM25 helps.
+- Two answers were marked wrong. One gives the right date as "January 5" where the check looks
+  for "5 January". In the other, the app said "not found" although search had found the page.
+- An earlier run answered 13 of the 50 English questions in Bangla. The prompt now names the
+  answer language, and this run had none.
+- The sample PDFs are fictional and make only 8 passages, so the real-notice scores say more.
 
 ## What breaks with Bangla, and what I did about it
 
@@ -261,9 +376,8 @@ CI runs the same checks on every push and pull request.
 - **Docker:** `docker build -t bangla-doc-qa .` then
   `docker run -p 7860:7860 --env-file .env bangla-doc-qa`.
   The image has no PyTorch (about 300 MB) and pre-loads the sample PDFs.
-- **Hugging Face Spaces (free):** `uv run --with huggingface_hub python scripts/deploy_space.py`
-  creates the Space, stores the keys as encrypted secrets and sets demo limits
-  (upload size, questions per day). Step by step: [docs/DEPLOY.md](docs/DEPLOY.md).
+- **Render (free) or Hugging Face Spaces (paid plan):** step by step in
+  [docs/DEPLOY.md](docs/DEPLOY.md), with limits that protect the free API quota.
 
 ## Roadmap
 

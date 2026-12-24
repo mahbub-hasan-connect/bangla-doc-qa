@@ -260,3 +260,32 @@ def test_reupload_embeds_only_the_new_file_and_search_still_works(settings: Sett
     # Each chunk must still line up with its own vector.
     for position, chunk in enumerate(p.index.chunks):
         assert p.index.search_vector(chunk.text, 1)[0][0] == position
+
+
+@pytest.mark.parametrize(
+    ("question", "expected"),
+    [
+        ("When does the annual exam start?", "Write the answer in English"),
+        ("পরীক্ষা কবে শুরু হবে?", "Write the answer in Bangla script"),
+        ("porikkha kobe shuru hobe?", "Write the answer in Bangla script"),
+    ],
+)
+def test_prompt_names_the_answer_language(
+    loaded_pipeline: RAGPipeline, fake_llm: FakeLLM, question: str, expected: str
+) -> None:
+    fake_llm.rewrite_reply = "BN: পরীক্ষা কবে শুরু হবে?\nEN: When will the exam start?"
+    loaded_pipeline.ask(question)
+    assert expected in fake_llm.calls[-1][1]
+
+
+def test_citation_markers_match_the_source_list(
+    loaded_pipeline: RAGPipeline, fake_llm: FakeLLM
+) -> None:
+    contexts = loaded_pipeline.retrieve("stipend")
+    fake_llm.reply = "First fact [3]. Second fact [১][3]."  # models also use Bangla digits
+    answer = loaded_pipeline.ask("stipend")
+    assert answer.answer == "First fact [1]. Second fact [2][1]."
+    assert [c.snippet for c in answer.citations] == [
+        contexts[2].chunk.text[:300],
+        contexts[0].chunk.text[:300],
+    ]
