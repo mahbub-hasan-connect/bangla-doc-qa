@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Ask questions about Bangla and English PDFs and get answers that cite the page they came from (hybrid RAG)."
 readme = "README.md"
 license = "MIT"
-authors = [{ name = "Faysal" }]
+authors = [{ name = "Mahbub Hasan" }]
 requires-python = ">=3.12"
 dependencies = [
     "bm25s>=0.3.17",
