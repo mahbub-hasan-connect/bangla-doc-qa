@@ -10,7 +10,7 @@ policies, and ask questions in either language. The app answers in the language 
 question and cites the **file and page** each fact came from. When the documents don't
 contain the answer, it says so instead of guessing.
 
-> **Live demo:** _add your demo link here_
+> 
 
 Example of the kind of output it gives:
 
